@@ -130,7 +130,18 @@ export default function Layout() {
               >
                 Sign in
               </button>
-            )}
+                        )}
+
+            <img
+              src="/KSIT.png"
+              alt="KSIT Logo"
+              style={{
+                width: '48px',
+                height: '48px',
+                objectFit: 'contain',
+                marginLeft: '10px'
+              }}
+            />
           </div>
         </header>
 
